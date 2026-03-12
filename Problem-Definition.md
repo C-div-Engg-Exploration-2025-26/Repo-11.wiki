@@ -31,3 +31,7 @@
 19 | What extra features would you like? | Easy scanning and simple software. | Yes |   |  
 20 | Do you want automatic scanning settings? | Yes, automatic settings would be helpful. |   | Yes |  
 
+
+
+
+
