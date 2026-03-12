@@ -32,6 +32,16 @@
 20 | Do you want automatic scanning settings? | Yes, automatic settings would be helpful. |   | Yes |  
 
 
+### 3.2 Basic survey and requirements
+### 3.3 Identifying client's objectives
+|Sl.no|objectives|
+|-----|----------|
+1 |Fully automated scanning process|
+2 |Lightweight and compact form factor|
+3 |Economical (Low production/maintenance cost)|
+4 |Eco-friendly materials and low power consumption|
+5 |Portable (Easily transportable for field use)|
+6 |Plug-and-play / Easy to use interface|
 
 
 
