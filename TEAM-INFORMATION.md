@@ -1,6 +1,9 @@
-Team no 11
-326   Gourish N
-328   Shishir V
-335  Deepa
-337   Tanu p
-363   Shreyas N
+# 1.TEAM INFORMATION
+|Sl.No.|Name|SRN|Roll No.|
+|------|----|---|--------|
+|1|Shishir|01FE25BCS044|328|
+|2|Shreyas|01FE25BCS253|363|
+|3|Gourish|01FE25BCS042|326|
+|4|Tanu|01FE25BCS053|337|
+|5|Deepa|01FE25BCS051|335|
+
