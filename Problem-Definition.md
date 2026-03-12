@@ -1,0 +1,19 @@
+Need statement
+Questions	Answers	Objective	Function	Constraint
+1	What is your budget for a 3D scanner?	Around ₹2000.			Yes
+2	What will you use the 3D scanner for?	For scanning small objects and making 3D models on a computer.		Yes	
+3	What type of objects do you want to scan?	Small objects like toys or parts.		Yes	
+4	What size objects do you want to scan?	Up to 15–20 cm objects.			Yes
+5	How important is accuracy to you?	Medium accuracy is enough.	Yes		
+6	Do you need high detail in scans?	Basic detail is enough.	Yes		
+7	How fast should the scanning be?	Moderate scanning speed.	Yes		
+8	Do you prefer a handheld or fixed scanner?	Fixed/table type scanner.	Yes		
+9	Should the scanner be portable?	No need for high portability.	Yes		
+10	Do you prefer wireless or wired?	Wired connection is fine.			Yes
+11	What connectivity do you want? (USB/Wi-Fi/Bluetooth)	USB connection.			Yes
+12	Which file formats do you need? (STL/OBJ)	STL format.		Yes	
+13	Do you need CAD or 3D printing compatibility?	Yes, for basic 3D software.		Yes	
+14	Which scanning type do you prefer? (laser/light)	Camera-based scanning.		Yes	
+15	Should the scanner be easy to set up?	Simple and easy setup.	Yes		
+16	Do you want a touchscreen?	No touchscreen needed.	Yes		
+17	Do you prefer battery or plug power?	Plug-in power.			Yes
