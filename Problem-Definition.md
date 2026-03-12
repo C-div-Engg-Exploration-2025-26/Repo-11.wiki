@@ -1,6 +1,6 @@
 
-| Questions | Answers | Objective | Function | Constraint|
-| ----------|---------|-----------|----------|-----------|
+|Sl.no| Questions | Answers | Objective | Function | Constraint|
+|-----|-----------|---------|-----------|----------|-----------|
 1 | What is your budget for a 3D scanner? | Around ₹2000. |   |   | Yes
 2 | What will you use the 3D scanner for? | For scanning small objects and making 3D models on a computer. |   | Yes |  
 3 | What type of objects do you want to scan? | Small objects like toys or parts. |   | Yes |  
