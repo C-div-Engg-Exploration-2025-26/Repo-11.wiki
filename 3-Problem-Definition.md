@@ -12,7 +12,7 @@
 |-----|-----------|---------|-----------|----------|-----------|
 1 | What is your budget for a 3D scanner? | Around ₹2000. |   |   | Yes
 2 | What will you use the 3D scanner for? | For scanning small objects and making 3D models on a computer. |   | Yes |  
-3 | What type of objects do you want to scan? | Small objects like toys or parts. |   | Yes |  
+3 | What type of objects do you want to scan? | Small objects like toys or parts. |yes   |  |  
 4 | What size objects do you want to scan? | Up to 15–20 cm objects. |   |   | Yes
 5 | How important is accuracy to you? | Medium accuracy is enough. | Yes |   |  
 6 | Do you need high detail in scans? | Basic detail is enough. | Yes |   |  
