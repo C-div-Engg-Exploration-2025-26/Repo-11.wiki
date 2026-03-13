@@ -36,7 +36,7 @@
 5 |Portable (Easily transportable for field use)|
 6 |Plug-and-play / Easy to use interface|
 
-3.4 Problem Definition version 1
+### 3.4 Problem Definition version 1
 >Design a simple, low-cost 3D scanner that enables to scan small real-world objects and obtain a usable 3D model on a computer
 
 |Sl.no|constraints|
@@ -48,7 +48,7 @@
 5 |Plug-in power|
 6 | Less than 2 kg so it is easy to handle.|
 
-3.5 Problem Definition version 2
+### 3.5 Problem Definition version 2
 >Design a simple, low-cost 3D scanner that enables to scan small real-world objects and obtain a usable 3D model on a computer .The system should use easily available components, keep the total cost within ₹2000, remain compact, scan objects up to about 5–10 cm, and connect to a computer through USB
 
 |Sl.no|Functions|
@@ -58,5 +58,5 @@
 3 |Camera-based scanning.|
 4 |Yes, automatic settings would be helpful.|
 
-3.5 Problem Definition version 3
+### 3.5 Problem Definition version 3
 >Design a simple, low-cost 3D scanner that enables to scan small real-world objects and obtain a usable 3D model on a computer The system should use easily available components, keep the total cost within ₹2000, remain compact, scan objects up to about 5–10 cm, and connect to a computer through USB.The scanner should capture images of the object from multiple angles, process them using software, and generate a basic 3D model file such as STL or OBJ on the computer
