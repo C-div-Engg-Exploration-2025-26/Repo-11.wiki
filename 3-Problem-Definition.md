@@ -43,7 +43,7 @@
 5 |Portable (Easily transportable for field use)|
 6 |Plug-and-play / Easy to use interface|
 
-###3.4 Problem Definition version 1
+3.4 Problem Definition version 1
 >Design a simple, low-cost 3D scanner that enables to scan small real-world objects and obtain a usable 3D model on a computer
 
 |Sl.no|constraints|
