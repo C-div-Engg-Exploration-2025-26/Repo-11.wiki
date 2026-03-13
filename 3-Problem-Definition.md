@@ -21,7 +21,7 @@
 9 | Should the scanner be portable? | No need for high portability. | Yes |   |  
 10 | Do you prefer wireless or wired? | Wired connection is fine. |   |   | Yes
 11 | What connectivity do you want? (USB/Wi-Fi/Bluetooth) | USB connection. |   |   | Yes
-12 | Which file formats do you need? (STL/OBJ) | STL format. |   |  | yes 
+12 | Which file formats do you need? (STL/OBJ) | STL format / OBJ format |   |  | yes 
 13 | Do you need CAD or 3D printing compatibility? | Yes, for basic 3D software. |   | Yes |  
 14 | Which scanning type do you prefer? (laser/light) | Camera-based scanning. |   | Yes |  
 15 | Should the scanner be easy to set up? | Simple and easy setup. | Yes |   |  
