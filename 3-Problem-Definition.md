@@ -44,4 +44,13 @@
 6 |Plug-and-play / Easy to use interface|
 
 
-
+### 3.2 Basic survey and requirements
+### 3.3 Identifying client's constraints
+|Sl.no|constraints|
+|-----|----------|
+1 |Budget around 2000|
+2 |Less than 2 kg weight|
+3 |Economical (Low production/maintenance cost)|
+4 |Eco-friendly materials and low power consumption|
+5 |Portable (Easily transportable for field use)|
+6 |Plug-and-play / Easy to use interface|
