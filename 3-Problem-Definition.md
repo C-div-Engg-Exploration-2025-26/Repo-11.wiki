@@ -50,7 +50,9 @@
 |-----|----------|
 1 |Budget around 2000|
 2 |Less than 2 kg weight|
-3 |Economical (Low production/maintenance cost)|
+3 |esign a simple, low-cost 3D scanner that enables to scan small real-world objects and obtain a usable 3D model on a computer .The system should use easily available components, keep the total cost within ₹2000, remain compact, scan objects up to about 5–10 cm, and connect to a computer through USB
+
+>Design a simple, low-cost 3D scanner that enables to scan small real-world objects and obtain a usable 3D model on a computer The system should use easily available components, keep the total cost within ₹2000, remain compact, scan objects up to about 5–10 cm, and connect to a computer through USB.The scanner should capture images of the object from multiple angles, process them using software, and generate a basic 3D model file such as STL or OBJ on the computer|
 4 |Eco-friendly materials and low power consumption|
 5 |Portable (Easily transportable for field use)|
 6 |Plug-and-play / Easy to use interface|
