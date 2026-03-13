@@ -2,9 +2,9 @@
 
 >Design a simple, low-cost 3D scanner that enables to scan small real-world objects and obtain a usable 3D model on a computer.
 
->The system should use easily available components, keep the total cost within ₹2000, remain compact, scan objects up to about 5–10 cm, and connect to a computer through USB
+>Design a simple, low-cost 3D scanner that enables to scan small real-world objects and obtain a usable 3D model on a computer .The system should use easily available components, keep the total cost within ₹2000, remain compact, scan objects up to about 5–10 cm, and connect to a computer through USB
 
->The scanner should capture images of the object from multiple angles, process them using software, and generate a basic 3D model file such as STL or OBJ on the computer
+>Design a simple, low-cost 3D scanner that enables to scan small real-world objects and obtain a usable 3D model on a computer The system should use easily available components, keep the total cost within ₹2000, remain compact, scan objects up to about 5–10 cm, and connect to a computer through USB.The scanner should capture images of the object from multiple angles, process them using software, and generate a basic 3D model file such as STL or OBJ on the computer
 
 ### Question and Answer
 
