@@ -21,13 +21,13 @@
 9 | Should the scanner be portable? | No need for high portability. | Yes |   |  
 10 | Do you prefer wireless or wired? | Wired connection is fine. |   |   | Yes
 11 | What connectivity do you want? (USB/Wi-Fi/Bluetooth) | USB connection. |   |   | Yes
-12 | Which file formats do you need? (STL/OBJ) | STL format. |   | Yes |  
+12 | Which file formats do you need? (STL/OBJ) | STL format. |   |  | yes 
 13 | Do you need CAD or 3D printing compatibility? | Yes, for basic 3D software. |   | Yes |  
 14 | Which scanning type do you prefer? (laser/light) | Camera-based scanning. |   | Yes |  
 15 | Should the scanner be easy to set up? | Simple and easy setup. | Yes |   |  
 16 | Do you want a touchscreen? | No touchscreen needed. | Yes |   |  
 17 | Do you prefer battery or plug power? | Plug-in power. |   |   | Yes
-18 | What should be the maximum weight of the 3D scanner? | Less than 2 kg so it is easy to handle. |   | Yes |  
+18 | What should be the maximum weight of the 3D scanner? | Less than 2 kg so it is easy to handle. |   |   |  yes
 19 | What extra features would you like? | Easy scanning and simple software. | Yes |   |  
 20 | Do you want automatic scanning settings? | Yes, automatic settings would be helpful. |   | Yes |  
 
